@@ -1,0 +1,12 @@
+apiVersion: v2
+name: banknifty-oi-collector
+description: Helm chart for the BANKNIFTY Open Interest collector
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+keywords:
+  - banknifty
+  - python
+  - aws
+  - eks
+  - gitops
